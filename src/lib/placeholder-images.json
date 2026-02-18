@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "linen-pro",
+      "description": "High-end Belgian linen canvas texture",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.40 PM.jpeg",
+      "imageHint": "linen texture"
+    },
+    {
+      "id": "cotton-fine",
+      "description": "Fine cotton duck canvas surface",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.41 PM (1).jpeg",
+      "imageHint": "cotton fabric"
+    },
+    {
+      "id": "raw-linen",
+      "description": "Raw unprimed linen roll",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.41 PM (2).jpeg",
+      "imageHint": "raw linen"
+    },
+    {
+      "id": "cotton-birch",
+      "description": "Canvas mounted on wooden birch panel",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.41 PM.jpeg",
+      "imageHint": "wood panel"
+    },
+    {
+      "id": "portrait-fine",
+      "description": "Extra smooth portrait grade linen",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.42 PM (1).jpeg",
+      "imageHint": "smooth texture"
+    },
+    {
+      "id": "jumbo-roll",
+      "description": "Large scale industrial canvas roll",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.42 PM (2).jpeg",
+      "imageHint": "canvas roll"
+    },
+    {
+      "id": "canvas-texture",
+      "description": "Artistic canvas texture",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.42 PM (3).jpeg",
+      "imageHint": "canvas texture"
+    },
+    {
+      "id": "artistic-canvas",
+      "description": "Artistic canvas background",
+      "imageUrl": "/images/WhatsApp Image 2026-02-18 at 8.46.42 PM.jpeg",
+      "imageHint": "artistic canvas"
+    }
+  ]
+}
